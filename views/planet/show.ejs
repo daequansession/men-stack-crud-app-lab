@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= fruit.name %></title>
+  </head>
+  <body>
+    <h1><%= planet.name %></h1>
+    <a class="planets-index-link" href="/planets">Back to Planets</a>
+    <a href="/planets/<%= planet._id %>/edit">Edit <%= planet.name %></a>
+
+    <% if (planet.isReadyToEat) { %>
+    <p>This planet is hospitable!</p>
+    <% } else { %>
+    <p>This planet is not hospitable!</p>
+    <% } %>
+
+    <form action="/planets/<%=planet._id%>?_method=DELETE" method="POST">
+      <button type="submit">Delete <%= planet.name %></button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create a Planet</title>
+  </head>
+  <body>
+    <h1>Create a New Planet!</h1>
+    <a href="/">Home</a>
+    <a class="planets-index-link" href="/planets/">Back to Planets</a>
+
+    <form action="/planets" method="POST">
+      <label for="name">Planet's Name:</label>
+      <input type="text" name="name" id="name" />
+      <div class="checkbox-div">
+        <label for="isReadyToEat"> Can you survive?</label>
+        <input type="checkbox" name="isReadyToEat" id="isReadyToEat" />
+      </div>
+
+      <button type="submit">Add Planet</button>
+    </form>
+  </body>
+</html>
